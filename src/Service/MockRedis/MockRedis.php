@@ -7,7 +7,7 @@ use Snc\RedisBundle\DependencyInjection\Configuration\RedisDsn;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\Filesystem\Filesystem;
 
-class MockRedis extends Redis
+class MockRedis extends Redis implements MockRedisInterface
 {
     private string $filesDir;
     private Filesystem $filesystem;
