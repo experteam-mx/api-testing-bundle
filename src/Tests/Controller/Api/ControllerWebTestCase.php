@@ -173,7 +173,7 @@ class ControllerWebTestCase extends WebTestCase
      * @param string|null $keysType
      * @return void
      */
-    protected function assertArrayHasKeys(array $array, array $keys, string $keysType = null): void
+    protected function assertArrayHasKeys(array $array, array $keys, ?string $keysType = null): void
     {
         foreach ($keys as $key) {
             $this->assertArrayHasKey($key, $array);
