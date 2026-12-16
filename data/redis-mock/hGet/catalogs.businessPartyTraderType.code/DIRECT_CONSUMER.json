@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "code": "DIRECT_CONSUMER",
+  "name": "Direct Consumer",
+  "description": "To be used ex US only, applicable if Ultimate Consignee selected as a Business Part Role type. Private.",
+  "isActive": true,
+  "category": "Individual",
+  "esbCode": "DC",
+  "createdAt": "2022-09-02T18:21:46+00:00",
+  "updatedAt": "2025-02-07T21:54:39+00:00",
+  "translations": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "code": "BUSINESS",
+  "name": "Business",
+  "description": "Commercial operation (For Profit, Non Profit, NGOs, Clubs, Associations et al)",
+  "isActive": true,
+  "category": "Company",
+  "esbCode": "BU",
+  "createdAt": "2022-09-02T18:21:46+00:00",
+  "updatedAt": "2025-02-07T21:54:39+00:00",
+  "translations": []
+}
